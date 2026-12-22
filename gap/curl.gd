@@ -131,7 +131,7 @@ DeclareGlobalFunction("DeleteURL");
 #!       (corresponds to the curl option <C>CURLOPT_FOLLOWLOCATION</C>,
 #!       the default is <K>true</K>);
 #!     * <C>failOnError</C>: a boolean describing whether to regard
-#!       404 (and other 4xx) status codes as error
+#!       404 (and other 4xx) status codes as errors
 #!       (corresponds to the curl option <C>CURLOPT_FAILONERROR</C>,
 #!       the default is <K>false</K>).
 #!     * <C>maxTime</C>: Maximum time in seconds that you allow each transfer
